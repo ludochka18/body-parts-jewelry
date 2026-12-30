@@ -1,0 +1,15 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Body Parts Jewelry — Украшения для пирсинга</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><a href="./"><img src="logo.jpg" alt="Body Parts Jewelry"></a>
+<nav><a href="https://tattoobodyparts.ru/">Главная</a><a href="https://tattoobodyparts.ru/tattoo">Тату</a><a href="https://tattoobodyparts.ru/piercing">Пирсинг</a><a class="accent" href="#catalog">Украшения</a><a href="https://tattoobodyparts.ru/masters">Мастера</a><a href="https://tattoobodyparts.ru/about">О нас</a></nav>
+<aside><button onclick="favorites()" id="fav"></button><button class="primary" onclick="basket()" id="cart"></button></aside></header>
+<section id="home"><div class="hero"><h1><img src="title.jpg" alt="Украшения для пирсинга"></h1><div class="picture"></div><p>Поможем подобрать форму, размер и посадку украшения под ваш прокол.</p><div><a class="pill" href="#catalog">К каталогу</a><a class="accent" href="#info" onclick="tab(0)">О материалах</a></div></div>
+<section id="info"><div class="tabs"><button onclick="tab(0)">Материалы</button><button onclick="tab(1)">На заказ</button></div>
+<article><small>МАТЕРИАЛЫ</small><h2>Титан для пирсинга</h2><p>В студии можно подобрать украшение из титана ASTM F136. Если вы выбираете украшение для нового прокола или хотите заменить прежнее, мастер поможет подобрать материал, форму и размер с учётом особенностей прокола.</p></article>
+<article><small>ПО ВАШЕМУ ЭСКИЗУ</small><h2>Украшение на заказ</h2><p>Можно начать с фотографии, наброска или просто описания. Расскажите, для какого прокола вы хотите сделать украшение и что вам нравится. Вместе с ювелиром обсудим форму, металл и вставки, а затем уточним стоимость и сроки.</p><a class="accent" target="_blank" rel="noopener" href="https://t.me/tattoo_body_parts?text=Здравствуйте!%20Хочу%20обсудить%20украшение%20на%20заказ.">Обсудить идею ↗</a></article></section>
+<section id="catalog"><div class="bar"><h2>Каталог украшений <sup id="count"></sup></h2><label><span id="searchIcon"></span><input id="query" type="search" placeholder="Название или артикул" aria-label="Название или артикул" oninput="render()"></label></div>
+<div class="tools"><button id="all" onclick="categories()" aria-label="Все разделы"></button><div id="types"></div><button id="more" onclick="$('types').scrollBy({left:260,behavior:'smooth'})" aria-label="Дальше">›</button><div class="settings"><button onclick="sorting()" id="sort"></button><button onclick="filters()" id="filter"></button></div></div>
+<div id="items"></div></section></section>
+<section id="detail" hidden></section>
+</main><footer><img src="logo.jpg" alt="Body Parts Jewelry"><div><a href="https://tattoobodyparts.ru/privacy">Политика конфиденциальности</a><a href="https://tattoobodyparts.ru/offer">Договор оферты</a></div><div><a href="https://vk.com/studio_bodyparts">ВКонтакте</a><a href="https://t.me/tattoo_body_parts">Telegram</a></div></footer>
+<dialog id="modal"></dialog><script src="data.js"></script><script src="app.js"></script></body></html>
